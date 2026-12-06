@@ -2,6 +2,7 @@ services:
   - type: web
     name: learnmate-lnm-api
     runtime: python
+    plan: free
     rootDir: backend
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
@@ -27,6 +28,6 @@ services:
       - key: SUPABASE_SERVICE_ROLE_KEY
         sync: false
       - key: SUPABASE_JWT_SECRET
-        sync: false
+        value: ""
       - key: SUPABASE_VERIFY_SESSION_WITH_AUTH_SERVER
         value: "false"
