@@ -1,0 +1,164 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  :root {
+    --bg-primary: #F7F5EF;
+    --bg-secondary: #EFEBE1;
+    --bg-card: #FDFCF9;
+    --text-primary: #242522;
+    --text-secondary: #77766F;
+    --accent-primary: #D65A3A;
+    --accent-secondary: #E6B653;
+    --accent-success: #71866A;
+    --border-color: #DED9CD;
+  }
+
+  html {
+    font-family: 'Manrope', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.55;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    margin: 0;
+  }
+
+  .font-serif-editorial {
+    font-family: 'DM Serif Display', 'Noto Sans Devanagari', Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CCC6B8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A9A292;
+}
+
+/* KaTeX paper clarity */
+.katex {
+  color: #242522;
+  font-size: 1.02em;
+}
+
+.katex-display {
+  margin: 0.85rem 0;
+  padding: 0.75rem 1rem;
+  background-color: #EFEBE1;
+  border: 1px solid #DED9CD;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.markdown-prose {
+  color: #242522;
+}
+
+.markdown-prose p {
+  margin-bottom: 0.65rem;
+  line-height: 1.65;
+}
+
+.markdown-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-prose h1,
+.markdown-prose h2,
+.markdown-prose h3 {
+  font-family: 'DM Serif Display', 'Noto Sans Devanagari', Georgia, serif;
+  color: #242522;
+  margin-top: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.markdown-prose ul,
+.markdown-prose ol {
+  margin-left: 1.3rem;
+  margin-bottom: 0.65rem;
+}
+
+.markdown-prose ul {
+  list-style-type: disc;
+}
+
+.markdown-prose ol {
+  list-style-type: decimal;
+}
+
+.markdown-prose li {
+  margin-bottom: 0.25rem;
+}
+
+.markdown-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.84rem;
+  background-color: #FDFCF9;
+  border: 1px solid #DED9CD;
+}
+
+.markdown-prose th {
+  background-color: #EFEBE1;
+  color: #242522;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.5rem 0.7rem;
+  border-bottom: 1px solid #DED9CD;
+}
+
+.markdown-prose td {
+  padding: 0.45rem 0.7rem;
+  border-bottom: 1px solid #DED9CD;
+}
+
+.markdown-prose pre {
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 0.65rem 0;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  background-color: #242522;
+  color: #F7F5EF;
+  border: 1px solid #3C3D38;
+}
+
+.markdown-prose code:not(pre code) {
+  padding: 0.14rem 0.38rem;
+  border-radius: 4px;
+  font-size: 0.84em;
+  background-color: #EFEBE1;
+  color: #B44528;
+  border: 1px solid #DED9CD;
+}
